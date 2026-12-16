@@ -80,14 +80,6 @@ h1 em{font-style:italic;color:var(--accent-dark)}
 .skills{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.5rem;margin-top:1.5rem;max-width:34rem}
 .skills li{padding:.36rem .82rem;border:1px solid var(--line);border-radius:999px;background:var(--surface);font-size:.9rem;font-weight:500;color:var(--ink);line-height:1.35}
 
-/* IA na prática: linhas editoriais, sem cards */
-.ia-list{border-top:1px solid var(--line)}
-.ia-row{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.6fr);gap:1rem 3rem;padding-block:1.7rem;border-bottom:1px solid var(--line);align-items:baseline}
-.ia-row h3{font-family:var(--serif);font-size:1.38rem;font-weight:500;line-height:1.3}
-.ia-row h3 span{display:block;font-family:var(--sans);font-size:.78rem;font-weight:600;letter-spacing:.09em;text-transform:uppercase;color:var(--sage);margin-bottom:.45rem}
-.ia-row p{color:var(--muted);font-size:.99rem;max-width:62ch}
-.ia-row p strong{color:var(--ink);font-weight:600}
-
 .photo{max-width:360px;justify-self:end;width:100%;text-align:center}
 .photo-box{
   aspect-ratio:1;border-radius:50%;background:var(--sand);
@@ -201,7 +193,6 @@ footer strong{color:var(--ink);font-weight:600}
   .proof{grid-template-columns:1fr;gap:1.1rem}
   .case-head{grid-template-columns:1fr}
   .case-meta{text-align:left}
-  .ia-row{grid-template-columns:1fr;gap:.55rem}
   .job{grid-template-columns:1fr;gap:.35rem}
   nav.main a{padding-inline:.5rem}
 }
@@ -235,7 +226,6 @@ footer strong{color:var(--ink);font-weight:600}
     <a class="brand" href="#conteudo">Gustavo Farias</a>
     <nav class="main" aria-label="Índice do portfólio">
       <a href="#cases">Cases</a>
-      <a href="#ia">IA</a>
       <a href="#experiencia">Experiência</a>
       <a href="#sobre">Sobre</a>
     </nav>
@@ -305,7 +295,7 @@ footer strong{color:var(--ink);font-weight:600}
             <h4>Minha atuação</h4>
             <ul>
               <li><strong>Troquei o Scrum pelo Kanban</strong> no Jira. Defini Upstream e Downstream, limites de WIP e classes de serviço para urgências.</li>
-              <li><strong>Conduzi a primeira etapa do lake analítico na AWS</strong>, do escopo ao aceite. Cuidei de priorização, orçamento, marcos e decisões de privacidade.</li>
+              <li><strong>Conduzi a primeira etapa do lake analítico na AWS</strong>, do escopo ao aceite. Cuidei de priorização, orçamento, marcos e decisões de privacidade. Com essa base, os indicadores da operação — numa plataforma que inclui a MIA, IA de marketing — deixaram de depender de extrações manuais e de consultas ao banco de produção.</li>
               <li><strong>Liderei a migração gradual para a AWS.</strong> Também organizei a rotina de OKRs e orçamento, com registros que a diretoria podia conferir.</li>
             </ul>
           </div>
@@ -454,32 +444,7 @@ footer strong{color:var(--ink);font-weight:600}
         <article class="how-step">
           <p class="n">três</p>
           <h3>Medir e ajustar</h3>
-          <p>Acompanho vazão e cycle time. Se os números mostram atraso ou acúmulo, mudo o fluxo.</p>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- IA NA PRÁTICA -->
-  <section class="block" id="ia" aria-labelledby="ia-t" style="padding-top:0">
-    <div class="wrap">
-      <div class="sec-head">
-        <p class="eyebrow">IA na prática</p>
-        <h2 id="ia-t">Como uso IA no trabalho</h2>
-        <p>Uso IA para reduzir tarefas repetitivas. Defino onde ela pode ser usada, reviso o resultado e confiro as fontes antes de aplicá-lo.</p>
-      </div>
-      <div class="ia-list">
-        <article class="ia-row">
-          <h3><span>Gestão</span>Status e relatórios</h3>
-          <p>Uso <strong>pilotos e automações</strong> para montar relatórios de status e organizar as informações do projeto. A decisão final fica comigo ou com o time.</p>
-        </article>
-        <article class="ia-row">
-          <h3><span>Produto e dados</span>Dados da plataforma na BIUD</h3>
-          <p>A plataforma Crescimento Sustentável, feita com o Sebrae, inclui a <strong>MIA, IA de marketing</strong>. Na BIUD, meu trabalho foi cuidar da base de dados: conduzi o <strong>lake analítico na AWS</strong>, com regras de privacidade, e ele recebeu <strong>aceite formal</strong>. Assim, os indicadores deixaram de depender de extrações manuais.</p>
-        </article>
-        <article class="ia-row">
-          <h3><span>Formação</span>Cursos que fiz</h3>
-          <p>Fiz formação em <strong>Claude Code e agentes de IA</strong>, voltada ao trabalho de gestão. Também fiz o curso <strong>Generative AI Overview for Project Managers</strong>, do PMI, sobre IA generativa para gerentes de projetos. Uso o que aprendi para automatizar rotinas e organizar informações.</p>
+          <p>Acompanho vazão e cycle time. Se os números mostram atraso ou acúmulo, mudo o fluxo. Uso IA e automações para montar status e relatórios a partir desses números, sempre com a minha revisão antes de compartilhar — a decisão continua comigo e com o time.</p>
         </article>
       </div>
     </div>
@@ -565,7 +530,7 @@ footer strong{color:var(--ink);font-weight:600}
           </li>
         </ul>
       </div>
-      <p class="tools" style="margin-top:1.8rem"><strong style="color:var(--ink);font-weight:600">Ferramentas:</strong> Jira · Confluence · Power BI · Claude Code · agentes de IA &nbsp;·&nbsp; <strong style="color:var(--ink);font-weight:600">Formação:</strong> MBA em Gestão de Projetos (UPIS) · MBA em Marketing e Inteligência Digital (FGV)</p>
+      <p class="tools" style="margin-top:1.8rem"><strong style="color:var(--ink);font-weight:600">Ferramentas:</strong> Jira · Confluence · Power BI · Claude Code · agentes de IA &nbsp;·&nbsp; <strong style="color:var(--ink);font-weight:600">Formação:</strong> MBA em Gestão de Projetos (UPIS) · MBA em Marketing e Inteligência Digital (FGV) · formação em Claude Code e agentes de IA · Generative AI Overview for Project Managers (PMI)</p>
 
     </div>
   </section>
@@ -638,5 +603,13 @@ footer strong{color:var(--ink);font-weight:600}
   </div>
 </footer>
 
+<!-- Tracking de visitas — GoatCounter (grátis, sem cookie).
+  Links com UTM para saber a origem de cada visita:
+  https://gustavofarias85.github.io/?utm_source=linkedin
+  https://gustavofarias85.github.io/?utm_source=cv
+  https://gustavofarias85.github.io/?utm_source=recrutador
+-->
+<script data-goatcounter="https://gustavofarias.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
 </body>
 </html>
